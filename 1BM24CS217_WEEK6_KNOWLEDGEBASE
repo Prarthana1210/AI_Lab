@@ -1,0 +1,27 @@
+# Propositional Logic Knowledge Base
+# Check whether a query is entailed by the Knowledge Base
+
+# Propositions
+rain = True
+wet_ground = False
+
+# Rule:
+# If it is raining, then the ground is wet
+if rain:
+    wet_ground = True
+
+# Knowledge Base
+print("Knowledge Base:")
+print("1. If it is raining, then the ground is wet.")
+print("2. It is raining.")
+
+# Query
+query = wet_ground
+
+print("\nQuery: The ground is wet.")
+
+# Check entailment
+if query:
+    print("Result: Query is entailed by the Knowledge Base.")
+else:
+    print("Result: Query is NOT entailed by the Knowledge Base.")

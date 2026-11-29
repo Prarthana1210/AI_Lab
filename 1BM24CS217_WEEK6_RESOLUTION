@@ -1,0 +1,38 @@
+# Propositional Logic Resolution
+
+# Knowledge Base
+# R = It is raining
+# W = Ground is wet
+
+# Clauses:
+# R -> W  becomes  ~R OR W
+# R       becomes  R
+
+print("Knowledge Base:")
+print("1. R -> W")
+print("2. R")
+
+print("\nQuery: W")
+
+print("\nConvert to CNF:")
+print("R -> W  =  ~R OR W")
+print("R")
+
+print("\nNegation of Query:")
+print("~W")
+
+print("\nResolution Steps:")
+
+# Step 1
+print("1. (~R OR W) and R")
+print("   Resolve R with ~R")
+print("   Result: W")
+
+# Step 2
+print("\n2. W and ~W")
+print("   Resolve W with ~W")
+print("   Result: Empty Clause (□)")
+
+print("\nConclusion:")
+print("Query W is proved using Resolution.")
+print("Therefore, KB entails W.")
